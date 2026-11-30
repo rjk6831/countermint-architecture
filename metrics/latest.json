@@ -1,34 +1,34 @@
 {
   "product": "countermint",
   "measured_at": "2026-11-30",
-  "commit": "96788334",
+  "commit": "b9f5b11c",
   "commit_date": "2026-11-30",
   "first_commit": "2026-07-02",
-  "commits_total": 1634,
-  "commits_last_30_days": 303,
+  "commits_total": 1635,
+  "commits_last_30_days": 304,
   "lines": {
-    "application": 255113,
-    "tests": 493232,
+    "application": 255284,
+    "tests": 493635,
     "migrations": 7967,
-    "infra": 31633,
-    "code_total": 787945,
+    "infra": 32077,
+    "code_total": 788963,
     "docs": 43862
   },
   "files": {
-    "application": 960,
-    "tests": 810,
-    "test_files": 693,
+    "application": 961,
+    "tests": 811,
+    "test_files": 694,
     "migrations": 92,
-    "infra": 152,
+    "infra": 153,
     "docs": 290,
-    "tracked": 3225
+    "tracked": 3228
   },
   "tests": {
-    "declared_cases": 7273,
+    "declared_cases": 7294,
     "js_cases": 2252,
     "js_parameterized_tables": 0,
-    "python_cases": 5021,
-    "python_parametrize_decorators": 1035
+    "python_cases": 5042,
+    "python_parametrize_decorators": 1040
   },
   "excluded": {
     "data_lines": 614016,

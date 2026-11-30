@@ -13,9 +13,9 @@ CounterMint takes a dealer from intake to a defensible valuation, a branded cust
 <!-- metrics:start -->
 | Application source | Automated tests | Test cases | Migrations |
 |---:|---:|---:|---:|
-| **254,728** lines | **492,987** lines in 691 files | **7,262** declared | **92** Alembic revisions |
+| **254,901** lines | **493,135** lines in 691 files | **7,268** declared | **92** Alembic revisions |
 
-<sub>Measured from the private product repository at commit `d0e79030` (2026-11-27); refreshed 2026-11-27. 787,315 lines of code in total across application, tests, migrations, and infrastructure; 1,632 commits since 2026-07-02, 301 in the last 30 days. Test cases: 5,014 pytest (1,034 parametrized) and 2,248 Node test-runner cases. Counting rules and the workflow that keeps this current: <a href="metrics/README.md">metrics/README.md</a>.</sub>
+<sub>Measured from the private product repository at commit `c433fd94` (2026-11-30); refreshed 2026-11-30. 787,636 lines of code in total across application, tests, migrations, and infrastructure; 1,633 commits since 2026-07-02, 302 in the last 30 days. Test cases: 5,020 pytest (1,034 parametrized) and 2,248 Node test-runner cases. Counting rules and the workflow that keeps this current: <a href="metrics/README.md">metrics/README.md</a>.</sub>
 <!-- metrics:end -->
 
 [![test cases](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Frjk6831%2Fcountermint-architecture%2Fmain%2Fmetrics%2Fbadges%2Ftests.json)](metrics/README.md)

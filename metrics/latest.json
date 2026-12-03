@@ -1,11 +1,11 @@
 {
   "product": "countermint",
   "measured_at": "2026-12-03",
-  "commit": "c2f0ee50",
+  "commit": "0d24a796",
   "commit_date": "2026-12-03",
   "first_commit": "2026-07-02",
-  "commits_total": 1640,
-  "commits_last_30_days": 309,
+  "commits_total": 1641,
+  "commits_last_30_days": 310,
   "lines": {
     "application": 379201,
     "tests": 495271,
@@ -21,7 +21,7 @@
     "migrations": 92,
     "infra": 158,
     "docs": 290,
-    "tracked": 3492
+    "tracked": 3494
   },
   "tests": {
     "declared_cases": 7379,
@@ -31,7 +31,7 @@
     "python_parametrize_decorators": 1065
   },
   "excluded": {
-    "data_lines": 1696960,
+    "data_lines": 1707556,
     "binary_files": 802,
     "lockfile_files": 2,
     "generated_files": 1
